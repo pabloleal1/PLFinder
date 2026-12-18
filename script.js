@@ -29,7 +29,7 @@ const headerCopy = {
     languageLabel: "Seleccionar idioma",
     sending: "Enviando solicitud...",
     success: "Solicitud enviada. Te responderemos lo antes posible.",
-    error: "No se pudo enviar la solicitud. Escríbenos a PLFinder@outlook.es."
+    error: "No se pudo enviar la solicitud. Escríbenos a info@plfinder.es."
   },
   en: {
     brandLabel: "PLFinder home",
@@ -51,7 +51,7 @@ const headerCopy = {
     languageLabel: "Select language",
     sending: "Sending request...",
     success: "Request sent. We will get back to you as soon as possible.",
-    error: "We could not send the request. Email us at PLFinder@outlook.es."
+    error: "We could not send the request. Email us at info@plfinder.es."
   },
   fr: {
     brandLabel: "Accueil PLFinder",
@@ -73,7 +73,7 @@ const headerCopy = {
     languageLabel: "Choisir la langue",
     sending: "Envoi de la demande...",
     success: "Demande envoyée. Nous vous répondrons dès que possible.",
-    error: "La demande n'a pas pu être envoyée. Écrivez-nous à PLFinder@outlook.es."
+    error: "La demande n'a pas pu être envoyée. Écrivez-nous à info@plfinder.es."
   },
   pt: {
     brandLabel: "Início PLFinder",
@@ -95,7 +95,7 @@ const headerCopy = {
     languageLabel: "Selecionar idioma",
     sending: "A enviar pedido...",
     success: "Pedido enviado. Responderemos o mais brevemente possível.",
-    error: "Não foi possível enviar o pedido. Escreva-nos para PLFinder@outlook.es."
+    error: "Não foi possível enviar o pedido. Escreva-nos para info@plfinder.es."
   }
 };
 

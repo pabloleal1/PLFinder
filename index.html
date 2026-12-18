@@ -2,15 +2,6 @@
 <html lang="es">
 
 <head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-72HEK7VD5T"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag() { dataLayer.push(arguments); }
-    gtag('js', new Date());
-
-    gtag('config', 'G-72HEK7VD5T');
-  </script>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Empresa de testing de software y QA | PLFinder</title>
@@ -43,7 +34,7 @@
       "name": "PLFinder",
       "url": "https://www.plfinder.es/",
       "logo": "https://www.plfinder.es/assets/plfinder-logo.jpeg",
-      "email": "PLFinder@outlook.es",
+      "email": "info@plfinder.es",
       "description": "Empresa de testing de software y QA para aplicaciones web, mobile, APIs, rendimiento y automatización de pruebas.",
       "areaServed": ["España", "Europa", "Latinoamérica"],
       "serviceType": [
@@ -58,7 +49,8 @@
       "sameAs": []
     }
   </script>
-  <link rel="stylesheet" href="styles.css?v=overflow-fix" />
+  <link rel="stylesheet" href="styles.css?v=footer-1" />
+  <script defer src="cookies.js?v=consent-1"></script>
 </head>
 
 <body>
@@ -252,8 +244,36 @@
   </main>
 
   <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© 2026 PLFinder. Calidad, testing y automatización para productos digitales.</p>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="footer-logo" aria-label="PLFinder inicio">
+            <img src="assets/plfinder-logo.jpeg" alt="PLFinder" width="156" height="52" loading="lazy" />
+          </a>
+          <p class="footer-tagline">QA y testing para lanzar con confianza.</p>
+          <p class="footer-description">Cuidamos la calidad de tu producto para que tu equipo avance con más calma y control.</p>
+        </div>
+        <nav class="footer-services" aria-labelledby="footer-services-title">
+          <h2 id="footer-services-title">Servicios</h2>
+          <ul>
+              <li><a href="testing-software.html">Testing de software</a></li>
+              <li><a href="automatizacion-pruebas.html">Automatización de pruebas</a></li>
+              <li><a href="testing-apis.html">Testing de APIs</a></li>
+              <li><a href="consultoria-qa.html">Consultoría QA</a></li>
+              <li><a class="footer-all-services" href="servicios.html">Ver todos los servicios <span aria-hidden="true">→</span></a></li>
+          </ul>
+        </nav>
+        <div class="footer-contact">
+          <h2>Contacto</h2>
+          <a class="footer-email" href="mailto:info@plfinder.es">info@plfinder.es</a>
+          <p>Hablemos de la calidad de tu próximo lanzamiento.</p>
+          <a class="footer-cta" href="index.html#contact">Cuéntanos tu proyecto <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 PLFinder. Todos los derechos reservados.</p>
+        <button type="button" class="cookie-settings-link" data-cookie-settings>Configurar cookies</button>
+      </div>
     </div>
   </footer>
 
